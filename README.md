@@ -86,3 +86,8 @@ TABPFN_TOKEN=<Prior Labs API key> bash run_all.sh
 
 This downloads and prepares the data into `./data`, fits all models, draws `results/figures/` and
 computes `results/value.json`. Options and hardware notes: [DETAILS.md](DETAILS.md#reproduce).
+
+## License
+
+The code is under the [MIT License](LICENSE). The datasets and photos keep their own licences,
+listed in [DETAILS.md](DETAILS.md).
