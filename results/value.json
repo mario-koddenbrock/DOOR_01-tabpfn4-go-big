@@ -1,0 +1,45 @@
+{
+ "higgs": {
+  "best_cut": {
+   "data_share_needed": 0.786,
+   "ci95": [
+    0.692,
+    0.877
+   ],
+   "data_saved": 0.214,
+   "lhc_gwh_per_run_year_equivalent": 152
+  },
+  "cut_at_50pct_signal": {
+   "data_share_needed": 0.847,
+   "ci95": [
+    0.82,
+    0.879
+   ],
+   "data_saved": 0.153,
+   "lhc_gwh_per_run_year_equivalent": 108
+  },
+  "n_test": 100000,
+  "assumptions": {
+   "cern_gwh_2024": 1290,
+   "lhc_share": 0.55,
+   "min_background_events": 100
+  }
+ },
+ "motor": {
+  "motor_tnn": {
+   "tabpfn35_model": "tabpfn35",
+   "rmse_tabpfn4": 1.71,
+   "rmse_tabpfn35_at_cap": 3.44,
+   "n_train_cap": 1000000,
+   "rmse_tabpfn35_best": 2.16,
+   "n_train_best": 10000,
+   "margin_3rmse_k": {
+    "tabpfn4": 5.1,
+    "tabpfn35_at_cap": 10.3,
+    "tabpfn35_best": 6.5
+   },
+   "margin_gained_k_vs_cap": 5.2,
+   "margin_gained_k_vs_best": 1.3
+  }
+ }
+}

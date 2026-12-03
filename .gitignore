@@ -1,0 +1,8 @@
+data/
+results/smoke/
+results/**/predictions/
+__pycache__/
+.ruff_cache/
+.DS_Store
+cluster/
+scratch/
